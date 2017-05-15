@@ -1,0 +1,3 @@
+# DinoBot Wiki
+### Bot Infomation
+
